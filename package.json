@@ -1,0 +1,33 @@
+{
+  "name": "jcsp",
+  "version": "0.1.0",
+  "description": "CSP channels and coroutines for JavaScript. No dependencies. No TypeScript. Just CSP.",
+  "type": "module",
+  "main": "chan.js",
+  "exports": {
+    ".": "./chan.js"
+  },
+  "files": [
+    "chan.js"
+  ],
+  "scripts": {
+    "example:ping-pong": "node examples/ping-pong.js",
+    "example:fan-out": "node examples/fan-out-fan-in.js",
+    "example:select": "node examples/select-timeout.js",
+    "example:pipeline": "node examples/pipeline.js",
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "csp",
+    "channels",
+    "goroutines",
+    "concurrency",
+    "select",
+    "communicating-sequential-processes"
+  ],
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mlekudev/jcsp.git"
+  }
+}
